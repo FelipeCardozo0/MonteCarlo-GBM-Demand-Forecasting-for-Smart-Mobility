@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Cardozo"
+    given-names: "Felipe"
+    email: "felipehft@example.com"
+title: "GBM Demand Forecasting for Smart Mobility"
+version: 0.1.0
+date-released: 2024-10-17
+url: "https://github.com/felipehft/gbm-demand"
+keywords:
+  - forecasting
+  - geometric-brownian-motion
+  - monte-carlo
+  - demand-forecasting
+  - smart-mobility
+  - probabilistic-forecasting
+license: MIT
+repository-code: "https://github.com/felipehft/gbm-demand"
+abstract: >
+  A production-grade pipeline for probabilistic demand forecasting
+  using Geometric Brownian Motion (GBM) and Monte Carlo simulation.
+  Designed for non-market applications like bike-sharing systems,
+  with comprehensive backtesting, scenario analysis, and visualization.
+

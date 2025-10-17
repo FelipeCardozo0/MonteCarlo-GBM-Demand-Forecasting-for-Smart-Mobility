@@ -1,0 +1,43 @@
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+  reports: "reports"
+
+split:
+  train_end: "2016-12-31 23:59:00"
+  valid_end: "2017-03-31 23:59:00"
+  horizon_hours: [168, 720]
+
+baseline:
+  model: "gam"  # glm, gam, prophet
+  seasonal_fourier:
+    daily: 5
+    weekly: 3
+  weather_terms: ["t1", "wind_speed", "hum"]
+  holiday_effect: true
+
+gbm:
+  n_paths: 10000
+  dt_hours: 1
+  antithetic: true
+  control_variate: "baseline"
+  seed: 42
+  regime_by_hour: true
+  shrinkage_lambda: 0.1
+
+backtest:
+  window: "rolling"  # rolling or expanding
+  step_hours: 24
+  initial_train_days: 365
+
+plots:
+  dpi: 300
+  width: 12
+  height: 6
+  quantiles: [0.1, 0.25, 0.5, 0.75, 0.9]
+
+metrics:
+  coverage_levels: [0.8, 0.95]
+  pinball_quantiles: [0.1, 0.5, 0.9]
+
